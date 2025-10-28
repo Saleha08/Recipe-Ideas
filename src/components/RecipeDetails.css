@@ -1,0 +1,103 @@
+.recipe-details {
+  max-width: 900px;
+  margin: 2rem auto;
+  background-color: #ffffff;
+  /* border: 2px solid #a8e6cf; */ /* Removed border for cleaner box-shadow look */
+  border-radius: 15px;
+  padding: 2rem;
+  text-align: left;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.details-img {
+  width: 100%;
+  height: auto;
+  max-height: 400px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 1.5rem;
+}
+
+.recipe-details h2 {
+  color: #4a90e2; /* Primary color for detail title */
+  font-size: 2.5rem;
+  margin-top: 0;
+  margin-bottom: 1rem;
+  border-bottom: 2px solid #e0e0e0; /* Match app.css style */
+  padding-bottom: 0.5rem;
+}
+
+.recipe-details h3 {
+  margin-top: 2rem;
+  color: #ff7043; /* Accent color for section titles */
+  font-size: 1.5rem;
+  font-weight: 600;
+  border-bottom: 1px solid #ff7043;
+  padding-bottom: 0.3rem;
+}
+
+.ingredients-list {
+  list-style: none;
+  padding-left: 0;
+}
+
+.ingredients-list li {
+  border-bottom: 1px dashed #e0e0e0; /* Lighter, more subtle divider */
+  padding: 8px 0;
+  font-size: 1.05rem;
+  color: #555;
+}
+
+.instructions {
+  white-space: pre-line;
+  line-height: 1.7;
+  margin-top: 1rem;
+  color: #444;
+  font-size: 1.1rem;
+}
+
+.yt-link {
+  display: inline-block;
+  margin-top: 1.5rem;
+  background-color: #ff7043; /* Accent color for YouTube link */
+  padding: 0.8rem 1.5rem;
+  border-radius: 8px;
+  text-decoration: none;
+  color: #ffffff;
+  font-weight: 500;
+  transition: background 0.3s;
+}
+
+.yt-link:hover {
+  background-color: #e65c36;
+}
+
+.back-btn {
+  background-color: #4a90e2; /* Primary color for back button */
+  color: #ffffff;
+  padding: 0.8rem 1.5rem;
+  border: none;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+  margin-top: 1rem;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 500;
+  transition: background 0.3s;
+}
+
+.back-btn:hover {
+  background-color: #3b73b5;
+}
+
+/* Responsive adjustment */
+@media (max-width: 600px) {
+  .recipe-details {
+    padding: 1rem;
+    margin: 1rem auto;
+    border-radius: 8px;
+  }
+  .recipe-details h2 {
+    font-size: 2rem;
+  }
+}

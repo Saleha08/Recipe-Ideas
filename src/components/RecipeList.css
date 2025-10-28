@@ -1,0 +1,24 @@
+.recipe-list {
+  display: grid;
+  /* Responsive grid: Min 300px card width, max 4 columns */
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 2rem; /* Increased gap for better visual separation */
+  margin-top: 2rem;
+  padding: 1rem;
+}
+
+.no-results {
+  color: #888;
+  margin-top: 2rem;
+  font-size: 1.3rem;
+  grid-column: 1 / -1; /* Center text across the entire grid width */
+  text-align: center;
+}
+
+/* Adjust grid for smaller screens */
+@media (max-width: 650px) {
+  .recipe-list {
+    grid-template-columns: 1fr; /* Single column on very small screens */
+    gap: 1.5rem;
+  }
+}
